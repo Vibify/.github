@@ -18,18 +18,7 @@ Vibify is a social media platform built as .NET 11 microservices. Each service l
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    client([Client]) --> gateway[Gateway]
-    gateway --> identity[Identity]
-    gateway --> posts[Posts]
-    gateway --> chats[Chats]
-    gateway --> follows[Follows]
-    identity -- user events --> kafka[[Kafka]]
-    kafka --> posts
-    kafka --> chats
-    kafka --> follows
-```
+![Clients reach Identity, Posts, Chats and Follows through the nginx gateway. Identity publishes user events to Kafka, and Posts, Chats and Follows receive them.](https://raw.githubusercontent.com/Vibify/.github/master/assets/architecture.png)
 
 Every service follows Clean Architecture with commands and queries kept separate. Identity announces user changes on Kafka, and the other services keep their own copy of the users they need, so they never call Identity directly.
 
