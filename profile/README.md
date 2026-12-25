@@ -12,8 +12,8 @@ Vibify is a social media platform built as .NET 11 microservices. Each service l
 | [Vibify.Posts](https://github.com/Vibify/Vibify.Posts) | Posts, comments and likes | [![CI](https://github.com/Vibify/Vibify.Posts/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Posts/actions/workflows/ci.yml) |
 | [Vibify.Chats](https://github.com/Vibify/Vibify.Chats) | Chats and real-time messaging | [![CI](https://github.com/Vibify/Vibify.Chats/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Chats/actions/workflows/ci.yml) |
 | [Vibify.Follows](https://github.com/Vibify/Vibify.Follows) | Follower relationships and real-time notifications | [![CI](https://github.com/Vibify/Vibify.Follows/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Follows/actions/workflows/ci.yml) |
-| [Vibify.Gateway](https://github.com/Vibify/Vibify.Gateway) | The nginx gateway in front of all services | [![CI](https://github.com/Vibify/Vibify.Gateway/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Gateway/actions/workflows/ci.yml) |
-| [Vibify.Common](https://github.com/Vibify/Vibify.Common) | Shared building blocks and test helpers, published as NuGet packages, and the Docker Compose stacks that run the whole platform | [![CI](https://github.com/Vibify/Vibify.Common/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Common/actions/workflows/ci.yml) |
+| [Vibify.Gateway](https://github.com/Vibify/Vibify.Gateway) | The nginx gateway in front of all services, and the Docker Compose file that runs the whole platform | [![CI](https://github.com/Vibify/Vibify.Gateway/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Gateway/actions/workflows/ci.yml) |
+| [Vibify.Common](https://github.com/Vibify/Vibify.Common) | Shared building blocks and test helpers, published as NuGet packages, and the shared Docker Compose file | [![CI](https://github.com/Vibify/Vibify.Common/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Vibify/Vibify.Common/actions/workflows/ci.yml) |
 
 ## Architecture
 
@@ -32,6 +32,6 @@ Every service follows Clean Architecture with commands and queries kept separate
 
 ## Get started
 
-- **Run the whole platform:** follow [the infrastructure guide in Vibify.Common](https://github.com/Vibify/Vibify.Common/tree/master/infrastructure#run-the-full-stack).
-- **Work on one service:** clone its repository and run `docker compose up --build`. It starts with everything it depends on. The README explains the package token you need first.
+- **Run the whole platform:** follow [the guide in Vibify.Gateway](https://github.com/Vibify/Vibify.Gateway#run).
+- **Work on one service:** clone its repository and follow the README. One Docker Compose command starts the service with everything it depends on.
 - **Report a vulnerability:** use the private report form on the Security tab of the affected repository.
