@@ -6,5 +6,5 @@
 
 - [ ] Tests added or updated
 - [ ] `dotnet format --verify-no-changes` passes
-- [ ] Changes to the service's `Events` package stay compatible with the services that use it
-- [ ] README and `.env.example` updated if configuration changed
+- [ ] Changes to published packages stay compatible with the services that use them, or are called out above
+- [ ] README and `docker/.env.example` updated if configuration changed
